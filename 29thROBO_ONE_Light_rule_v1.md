@@ -1,9 +1,10 @@
 
-### 29th robo-one light rule _Ver1.0_
+### 29th robo-one light rule _Ver1.1_
 
 ![robo-one](pics/robo-one.png)  ![bra](pics/bra.png)
 
 - (1)V1.0_2026/10/20作成
+- (2)V1.1_2026/12/02修正
  
 # 第29回ROBO-ONE Light競技規則(案)
 ## 1.前文
